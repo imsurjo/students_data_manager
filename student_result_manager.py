@@ -114,7 +114,7 @@ while True:
         print("Exiting.....\n")
         break
 
-# invalid choise logic 
+# invalid choice logic 
         
     else:
             print("Invalid input, please choose a valid option from the list.\n")    
